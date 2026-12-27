@@ -106,5 +106,5 @@ Sem a repóba, sem PR-be, kommentbe vagy Issue-ba nem kerülhet:
 | Dátum | Tárgy | Döntés |
 |---|---|---|
 | 2026-12-27 | R0 automatikus merge | Marad, a 3. pont feltételeivel. |
-| 2026-12-27 | Ruleset a `main`-en | Legyen: kötelező PR és kötelező `build` check. A beállítást az MP végzi (ágens repóbeállítást nem módosít). |
+| 2026-12-27 | Ruleset a `main`-en | Megerősítve. A `main-protection` ruleset 2026-10-07 óta él: kötelező PR, kötelező `build` check, tiltott force-push és ágtörlés. Módosítani csak az MP módosíthatja (ágens repóbeállítást nem módosít). |
 | 2026-12-27 | Google Fonts | Helyben tárolt betűkészlet váltja ki (#11). |
