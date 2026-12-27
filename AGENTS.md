@@ -91,7 +91,7 @@ Sem a repóba, sem PR-be, kommentbe vagy Issue-ba nem kerülhet:
 - Statikus Astro-oldal, négy nyelven: HU (alap, `/`), EN (`/en/`), ZH (`/zh/`), KO (`/ko/`).
 - A magyar szöveg a forrás. A fordítás anyanyelvi lektorálás nélkül „nem hitelesített”, és ezt a PR jelzi.
 - A rögzített terminológiai döntések kötelezők: `docs/koreai-valtozat/README.md`, `docs/adatkezelesi-tajekoztato/README.md`.
-- Meglévő külső betöltés: Google Fonts (`src/layouts/Base.astro`). Minden további külső forrás R2.
+- A betűkészletek helyben tároltak (`@fontsource`, `src/styles/fonts*.css`); a kínai és a koreai betűket csak a `/zh/` és a `/ko/` oldalak töltik be. Külső betöltés nincs; bármely külső forrás R2.
 - A `docs/` tartalma nem kerül ki a honlapra.
 
 ## 9. Amit ágens soha nem tesz
