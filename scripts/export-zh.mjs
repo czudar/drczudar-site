@@ -15,9 +15,9 @@ out.push('');
 out.push('Ez a fájl a drczudar.hu tervezett honlap MINDEN kínai szövegét tartalmazza, hogy egyben átnézhető legyen: nyelvtan, szakmai regiszter, ázsiai kulturális kontextus. Kérjük „eredeti → javasolt" párokban a javaslatokat.');
 
 H('0) Cégnevek, regisztráció, névhasználati szabály (fix adatok)');
-L('- Megjelenő irodanév (ZH): 德和衡布达佩斯办公室 – teljes forma: 德和衡布达佩斯办公室（DHH Budapest Office / Czudar DHH Law Firm – Hungary）');
+L('- Megjelenő irodanév (ZH): 德和衡（匈牙利）律师事务所 – teljes forma: 德和衡（匈牙利）律师事务所（Czudar DHH Law Firm）');
 L('- Rövid latin márkanév: Czudar DHH / CZUDAR DHH LAW FIRM');
-L('- Hálózati anyacég (ZH): 北京德和衡律师事务所 (angol: DeHeng Law Offices / Beijing DHH Law Firm)');
+L('- Hálózati anyacég (ZH): 北京德和衡律师事务所 (angol: Beijing DHH Law Firm)');
 L('- Mottó (ZH, jelenleg hagyományos írásjegy): 和實生物，同則不繼 (a《国语·郑语》-ból)');
 L('- Munkatárs-nevek (a kínai oldalon jelenleg latin betűvel, nyugati sorrendben, „dr." előtaggal):');
 L('  - dr. Balázs Czudar — 创始合伙人、主任律师');

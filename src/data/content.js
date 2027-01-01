@@ -46,7 +46,7 @@ export const ui = {
 export const home = {
   hu: {
     heroTitle: 'Jogi megoldások személyre szabva',
-    heroSub: 'Hatékony és optimalizált jogvédelem — a Czudar DHH Ügyvédi Iroda, a Beijing DHH Law Firm (北京德和衡) budapesti irodája.',
+    heroSub: 'Hatékony és optimalizált jogvédelem — a Czudar DHH Ügyvédi Iroda (DHH Hungary), a Beijing DHH Law Firm (北京德和衡) hálózatának önálló magyarországi irodája.',
     valuesTitle: 'Értékeink',
     values: [
       { t: 'Professzionális szolgáltatás', d: 'Magas szintű szakértelemmel, kifinomult problémamegoldó készségekkel, etikus hozzáállással és jogi optimalizációval állunk Ügyfeleink rendelkezésére.' },
@@ -67,7 +67,7 @@ export const home = {
   },
   en: {
     heroTitle: 'Legal solutions, tailored to you',
-    heroSub: 'Effective, optimised protection — Czudar DHH Law Firm, the Budapest office of Beijing DHH Law Firm (北京德和衡).',
+    heroSub: 'Effective, optimised protection — Czudar DHH Law Firm (DHH Hungary), the independent Hungarian office of the Beijing DHH Law Firm (北京德和衡) network.',
     valuesTitle: 'Our values',
     values: [
       { t: 'Professional service', d: 'We serve our clients with deep expertise, refined problem-solving, an ethical approach and genuine legal optimisation.' },
@@ -88,7 +88,7 @@ export const home = {
   },
   zh: {
     heroTitle: '量身定制的法律解决方案',
-    heroSub: '高效、务实的法律保障——德和衡布达佩斯办公室（DHH Budapest Office / Czudar DHH Law Firm – Hungary），北京德和衡律师事务所在匈牙利的成员机构。',
+    heroSub: '高效、务实的法律保障——德和衡（匈牙利）律师事务所（Czudar DHH Law Firm），北京德和衡律师事务所网络在匈牙利的独立办公室。',
     valuesTitle: '我们的理念',
     values: [
       { t: '专业服务', d: '我们以深厚的专业功底、务实的问题解决能力、恪守职业道德的态度，为客户提供切实可行的法律方案。' },
@@ -109,7 +109,7 @@ export const home = {
   },
   ko: {
     heroTitle: '고객 맞춤형 법률 솔루션',
-    heroSub: '효율적이고 최적화된 법적 보호 — Czudar DHH 법률사무소는 베이징 DHH 법률사무소(北京德和衡)의 부다페스트 사무소입니다.',
+    heroSub: '효율적이고 최적화된 법적 보호 — Czudar DHH 법률사무소(DHH Hungary)는 베이징 DHH 법률사무소(北京德和衡) 네트워크의 독립적인 헝가리 사무소입니다.',
     valuesTitle: '핵심 가치',
     values: [
       { t: '전문적인 서비스', d: '높은 수준의 전문성과 정교한 문제 해결 능력, 윤리적인 자세, 그리고 법적 구조의 최적화를 바탕으로 고객을 지원합니다.' },
@@ -132,7 +132,7 @@ export const home = {
 
 // DHH nemzetközi hálózat — szerkesztői/brand blokk.
 // Forrás: KIZÁRÓLAG a DHH saját honlapja (deheheng.com) — MP-döntés, 2026-10-11.
-// Adatok (lekérdezve 2026-10-11): alapítva 2010 (enUS/about/jianjie); „50+ iroda”, „2000+ ügyvéd” (főoldal és about);
+// Adatok (lekérdezve 2027-01-01): alapítva 2010 (enUS/about/jianjie); „50+ iroda”, „3000+ ügyvéd” (főoldal és about);
 // 41 kínai + 16 tengerentúli iroda Ázsiában, Európában, Észak-Amerikában és Óceániában = 4 kontinens (enUS/organization).
 // FIGYELEM: a dehenglaw.com NEM a DHH, hanem a 德恒 (DeHeng Law Offices) — másik iroda; oda link nem mutathat.
 // MEGJEGYZÉS (VIS-D15, tenant-ready): a hálózati hovatartozás iroda-specifikus brand-adat;
@@ -145,11 +145,11 @@ export const network = {
     eyebrow: 'Nemzetközi háló',
     title: 'Átfogó jogi szolgáltatás, nemzetközi háttérrel',
     tagline: 'Helyi jelenlét. Globális kapcsolatok.',
-    body: 'Irodánk átfogó jogi támogatást nyújt hazai vállalatoknak, állami és önkormányzati szervezeteknek, valamint nemzetközi ügyfeleknek — magyar és angol nyelven. Kínai és tágabb ázsiai vonatkozású ügyekben a Beijing DHH Law Firm (北京德和衡) hálózatának ügyvédeivel együttműködve kínai nyelvi és nemzetközi szakmai támogatást biztosítunk. A Beijing DHH Law Firm (北京德和衡) budapesti irodájaként egyaránt segítjük az ázsiai piacra lépő hazai cégeket és a Magyarországon keresztül az Európai Unióba terjeszkedő ázsiai befektetőket.',
+    body: 'Irodánk átfogó jogi támogatást nyújt hazai vállalatoknak, állami és önkormányzati szervezeteknek, valamint nemzetközi ügyfeleknek — magyar és angol nyelven. Kínai és tágabb ázsiai vonatkozású ügyekben a Beijing DHH Law Firm (北京德和衡) hálózatának ügyvédeivel együttműködve kínai nyelvi és nemzetközi szakmai támogatást biztosítunk. A Beijing DHH Law Firm (北京德和衡) hálózatának önálló magyarországi irodájaként egyaránt segítjük az ázsiai piacra lépő hazai cégeket és a Magyarországon keresztül az Európai Unióba terjeszkedő ázsiai befektetőket.',
     stats: [
       { n: '2010', l: 'alapítva' },
       { n: '50+', l: 'iroda világszerte' },
-      { n: '2000+', l: 'ügyvéd' },
+      { n: '3000+', l: 'ügyvéd' },
       { n: '4', l: 'kontinens' },
     ],
     cta: 'A DHH nemzetközi hálózata',
@@ -158,11 +158,11 @@ export const network = {
     eyebrow: 'Global network',
     title: 'Comprehensive legal services, international reach',
     tagline: 'Local presence. Global connections.',
-    body: 'Our firm provides comprehensive legal support to domestic companies, state and municipal bodies, and international clients — in Hungarian and English. On China- and wider Asia-related matters, we work with lawyers across the Beijing DHH Law Firm (北京德和衡) network to provide Chinese-language and international expertise. As the Budapest office of the Beijing DHH Law Firm, we support both domestic companies entering Asian markets and Asian investors expanding into the European Union through Hungary.',
+    body: 'Our firm provides comprehensive legal support to domestic companies, state and municipal bodies, and international clients — in Hungarian and English. On China- and wider Asia-related matters, we work with lawyers across the Beijing DHH Law Firm (北京德和衡) network to provide Chinese-language and international expertise. As the independent Hungarian office of the Beijing DHH Law Firm network, we support both domestic companies entering Asian markets and Asian investors expanding into the European Union through Hungary.',
     stats: [
       { n: '2010', l: 'founded' },
       { n: '50+', l: 'offices worldwide' },
-      { n: '2,000+', l: 'lawyers' },
+      { n: '3,000+', l: 'lawyers' },
       { n: '4', l: 'continents' },
     ],
     cta: 'Explore the DHH network',
@@ -171,11 +171,11 @@ export const network = {
     eyebrow: '全球网络',
     title: '全面法律服务，背靠国际网络',
     tagline: '立足本地，联通全球。',
-    body: '我们为匈牙利本地企业、国家与地方公共机构以及国际客户提供全面的法律服务——以匈牙利语和英语沟通。涉及中国及更广泛亚洲事务时，我们与北京德和衡律师事务所网络的律师协作，提供中文及国际专业支持。作为北京德和衡律师事务所的布达佩斯办公室，我们既协助进入亚洲市场的匈牙利本地企业，也协助经由匈牙利进入欧盟的亚洲投资者。',
+    body: '我们为匈牙利本地企业、国家与地方公共机构以及国际客户提供全面的法律服务——以匈牙利语和英语沟通。涉及中国及更广泛亚洲事务时，我们与北京德和衡律师事务所网络的律师协作，提供中文及国际专业支持。作为北京德和衡律师事务所网络在匈牙利的独立办公室，我们既协助进入亚洲市场的匈牙利本地企业，也协助经由匈牙利进入欧盟的亚洲投资者。',
     stats: [
       { n: '2010', l: '成立' },
       { n: '50+', l: '全球办公室' },
-      { n: '2000+', l: '名律师' },
+      { n: '3000+', l: '名律师' },
       { n: '4', l: '大洲' },
     ],
     cta: '了解德和衡全球网络',
@@ -184,11 +184,11 @@ export const network = {
     eyebrow: '글로벌 네트워크',
     title: '국제적 기반을 갖춘 종합 법률 서비스',
     tagline: '현지에 뿌리내리고, 세계와 연결됩니다.',
-    body: '저희 사무소는 헝가리 국내 기업, 국가기관 및 지방자치단체, 그리고 해외 고객에게 헝가리어와 영어로 종합적인 법률 지원을 제공합니다. 중국 및 아시아 전반과 관련된 사안에서는 베이징 DHH 법률사무소(北京德和衡) 네트워크 소속 변호사들과 협력하여 중국어 지원과 국제적 전문성을 제공합니다. 베이징 DHH 법률사무소(北京德和衡)의 부다페스트 사무소로서, 아시아 시장에 진출하는 헝가리 기업과 헝가리를 거점으로 유럽연합(EU)에 진출하는 아시아 투자자를 모두 지원합니다.',
+    body: '저희 사무소는 헝가리 국내 기업, 국가기관 및 지방자치단체, 그리고 해외 고객에게 헝가리어와 영어로 종합적인 법률 지원을 제공합니다. 중국 및 아시아 전반과 관련된 사안에서는 베이징 DHH 법률사무소(北京德和衡) 네트워크 소속 변호사들과 협력하여 중국어 지원과 국제적 전문성을 제공합니다. 베이징 DHH 법률사무소(北京德和衡) 네트워크의 독립적인 헝가리 사무소로서, 아시아 시장에 진출하는 헝가리 기업과 헝가리를 거점으로 유럽연합(EU)에 진출하는 아시아 투자자를 모두 지원합니다.',
     stats: [
       { n: '2010', l: '설립 연도' },
       { n: '50+', l: '전 세계 사무소' },
-      { n: '2,000+', l: '소속 변호사' },
+      { n: '3,000+', l: '소속 변호사' },
       { n: '4', l: '대륙' },
     ],
     cta: 'DHH 글로벌 네트워크 살펴보기',
