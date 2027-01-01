@@ -9,7 +9,7 @@ excerpt: "Hungary's 2026 change of government is a regulatory reset, not an anti
 draft: false
 ---
 
-Written interview. Interviewee: Dr. Balázs Czudar, founding and managing partner of Czudar DHH Law Firm, Hungarian/EU strategic partner of DHH Beijing Law Firm (德和衡律师事务所). Interviewer: Cheng Tao.
+Written interview. Interviewee: Dr. Balázs Czudar, founding and managing partner of Czudar DHH Law Firm (DHH Hungary), the independent Hungarian office of the Beijing DHH Law Firm (北京德和衡) network. Interviewer: Cheng Tao.
 
 ## I. Executive Summary
 
@@ -99,4 +99,4 @@ EU readiness — documentation discipline for FSR and FDI screening obligations.
 
 A standing legal partner — one equally at home in Hungarian and EU law, able to respond quickly and precisely.
 
-As the Hungarian and EU strategic partner of DHH Beijing, this is precisely our role: guiding Chinese investors through this new — stricter but more predictable — system, from prevention to effective legal representation. For companies that arrive prepared or act in time, Hungary remains one of the best gateways into Europe.
+This is precisely our role at Czudar DHH Law Firm (DHH Hungary), the independent Hungarian office of the Beijing DHH Law Firm network: guiding Chinese investors through this new — stricter but more predictable — system, from prevention to effective legal representation. For companies that arrive prepared or act in time, Hungary remains one of the best gateways into Europe.
