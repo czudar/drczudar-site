@@ -1,0 +1,5 @@
+/* Kínai betűk (Noto Serif SC, Noto Sans SC) — csak a /zh/ oldalak töltik be. */
+@import '@fontsource/noto-serif-sc/500.css';
+@import '@fontsource/noto-serif-sc/700.css';
+@import '@fontsource/noto-sans-sc/400.css';
+@import '@fontsource/noto-sans-sc/500.css';

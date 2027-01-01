@@ -1,0 +1,13 @@
+/* Helyben tárolt betűkészletek (@fontsource, SIL OFL 1.1). Külső betöltés nincs.
+   A súlyok megegyeznek a korábbi Google Fonts-hívás súlyaival. Új súly csak itt vehető fel. */
+@import '@fontsource/cinzel/600.css';
+@import '@fontsource/cinzel/700.css';
+@import '@fontsource/cormorant-garamond/400.css';
+@import '@fontsource/cormorant-garamond/500.css';
+@import '@fontsource/cormorant-garamond/600.css';
+@import '@fontsource/cormorant-garamond/500-italic.css';
+@import '@fontsource/libre-franklin/300.css';
+@import '@fontsource/libre-franklin/400.css';
+@import '@fontsource/libre-franklin/500.css';
+@import '@fontsource/libre-franklin/600.css';
+@import '@fontsource/libre-franklin/700.css';

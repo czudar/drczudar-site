@@ -1,4 +1,7 @@
 ---
+import '../styles/fonts.css';
+import fontsZh from '../styles/fonts-zh.css?url';
+import fontsKo from '../styles/fonts-ko.css?url';
 import '../styles/brand.generated.css';
 import '../styles/global.css';
 import { brand, office } from '../data/brand.js';
@@ -46,9 +49,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   <meta name="twitter:card" content="summary" />
   <link rel="icon" type="image/png" href="/dhh-mark.png" />
   <link rel="apple-touch-icon" href="/dhh-mark.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Libre+Franklin:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500&family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" />
+  {locale === 'zh' && <link rel="stylesheet" href={fontsZh} />}
+  {locale === 'ko' && <link rel="stylesheet" href={fontsKo} />}
 </head>
 <body>
   <a class="skip" href="#main">{t.skipToContent}</a>
