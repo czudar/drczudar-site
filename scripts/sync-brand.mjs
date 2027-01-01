@@ -107,6 +107,7 @@ const css = `/* AUTOMATIKUSAN GENERÁLT a brand-tokens.yaml-ból — ne szerkesz
   `  --cinzel:'${f.cinzel}',Georgia,serif;\n` +
   `  --display:'${f.display}',Georgia,serif;\n` +
   `  --sans:'${f.body}',Arial,Helvetica,sans-serif;\n` +
+  `  --display-latin:'${f.display}';--sans-latin:'${f.body}';\n` + // csak a márkabetű, általános család nélkül (koreai betűlistához)
   `  --cjk:'Noto Serif SC',serif;--cjks:'Noto Sans SC',sans-serif;\n` +
   `  --kr:'Noto Serif KR',serif;--krs:'Noto Sans KR',sans-serif;\n}\n`;
 fs.writeFileSync(cssPath, css, 'utf8');

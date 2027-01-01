@@ -7,6 +7,7 @@
   --cinzel:'Cinzel',Georgia,serif;
   --display:'Cormorant Garamond',Georgia,serif;
   --sans:'Libre Franklin',Arial,Helvetica,sans-serif;
+  --display-latin:'Cormorant Garamond';--sans-latin:'Libre Franklin';
   --cjk:'Noto Serif SC',serif;--cjks:'Noto Sans SC',sans-serif;
   --kr:'Noto Serif KR',serif;--krs:'Noto Sans KR',sans-serif;
 }
