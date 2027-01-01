@@ -117,6 +117,7 @@ section.alt .post{background:#fff}
 .map-load:hover{background:var(--gold);color:var(--navy)}
 @media(max-width:560px){
   .cookie-in{flex-direction:column;align-items:stretch;gap:12px}
+  .cookie-msg{flex:0 1 auto}
   .cookie-actions{justify-content:flex-end}
 }
 
