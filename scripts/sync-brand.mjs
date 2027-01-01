@@ -50,7 +50,7 @@ const data = {
     name: { hu: T.brand.name_hu, en: T.brand.name_en, zh: T.brand.name_zh, ko: T.brand.name_ko || 'Czudar DHH 법률사무소' },
     networkLabel: T.brand.network_label,
     networkParent: { latin: 'Beijing DHH Law Firm', zh: T.brand.network_parent_zh || '北京德和衡' },
-    networkFooter: (T.documents && T.documents.network_footer) || 'DHH Budapest Office · 北京德和衡',
+    networkFooter: (T.documents && T.documents.network_footer) || 'DHH Hungary · 北京德和衡',
     tagline: {
       hu: T.brand.tagline_hu,
       en: T.brand.tagline_en,

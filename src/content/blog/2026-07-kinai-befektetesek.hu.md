@@ -9,7 +9,7 @@ excerpt: "A magyar kormányváltás nem kínaellenes fordulat, hanem szabályoz�
 draft: false
 ---
 
-Szerzők: Cheng Tao (北京德和衡（青岛）律师事务所 / DHH Qingdao) – dr. Czudar Balázs (DHH Budapest Office / Czudar DHH Law Firm – Hungary)
+Szerzők: Cheng Tao (北京德和衡（青岛）律师事务所 / DHH Qingdao) – dr. Czudar Balázs (DHH Hungary / Czudar DHH Ügyvédi Iroda)
 
 ## Absztrakt
 
@@ -141,4 +141,4 @@ Uniós dokumentációs készenlét az FSR-, FDI- és állami támogatási eljár
 
 A felügyelet szigorodása a piacra lépés küszöbét emeli, de nem gyengíti Magyarország alapvető előnyeit mint a kínai tőke európai gyártóközpontja. A földrajzi, adózási, ipari és kétoldalú jogi biztosítékokra épülő alapelőnyök változatlanok; aki teljes körű, folyamatos és bizonyítható megfelelési rendszert épít ki, annak Magyarország továbbra is a legjobb belépési pont az uniós piacra. Az egységesített, jogállamiságon alapuló új felügyeleti keretben a kiforrott jogi megfelelési képesség a kínai vállalatok tartós működésének központi versenyelőnye.
 
-A DHH Budapest Office (Czudar DHH Law Firm – Hungary) a Magyarországon befektető kínai vállalatok számára a teljes spektrumot lefedő jogi szolgáltatást nyújt: környezetvédelmi és engedélyezési megfelelés, munkajog, FDI- és FSR-eljárások, polgári és közigazgatási peres képviselet, valamint a büntetőjogi védelem koordinációja – a megelőzéstől a válságkezelésig, a projekt-előkészítéstől a kapacitásbővítésig kísérve a kínai befektetőket a magyarországi növekedés útján.
+A DHH Hungary (Czudar DHH Ügyvédi Iroda) a Magyarországon befektető kínai vállalatok számára a teljes spektrumot lefedő jogi szolgáltatást nyújt: környezetvédelmi és engedélyezési megfelelés, munkajog, FDI- és FSR-eljárások, polgári és közigazgatási peres képviselet, valamint a büntetőjogi védelem koordinációja – a megelőzéstől a válságkezelésig, a projekt-előkészítéstől a kapacitásbővítésig kísérve a kínai befektetőket a magyarországi növekedés útján.

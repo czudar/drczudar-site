@@ -13,7 +13,7 @@ reviewNote: "Updated on 29 October 2026: this article replaces the September 202
 
 *How Chinese companies in Hungary can prevent the risk of administrative sanctions today – Part II*
 
-Dr. Balázs Czudar, DHH Budapest Office (Czudar DHH Law Firm – Hungary); Cheng Tao 成焘, Shandong Deheng Law Firm (DHH Qingdao) · October 2026
+Dr. Balázs Czudar, DHH Hungary (Czudar DHH Law Firm); Cheng Tao 成焘, Shandong Deheng Law Firm (DHH Qingdao) · October 2026
 
 
 ## SUMMARY
@@ -183,7 +183,7 @@ In light of the current rules, the new fining regime in force since 25 October 2
 
 An internal compliance team is necessary but not sufficient to manage Hungarian regulatory risk: proceedings are conducted in Hungarian under strict deadlines; interview records become evidence; suspension orders are enforceable at once; under the new fining regime in force since 25 October 2026, the number and nature of earlier final decisions matter as much as the size of the fine; and reviews of subsidies and priority status are in substance negotiations, in which leverage depends on the quality of written evidence.
 
-The team of DHH Budapest Office (Czudar DHH Law Firm – Hungary) has long served Asian manufacturers in Hungary, with core lawyers practising for more than ten years, and offers the following defined legal services:
+The team of DHH Hungary (Czudar DHH Law Firm) has long served Asian manufacturers in Hungary, with core lawyers practising for more than ten years, and offers the following defined legal services:
 
 1. Enforcement-oriented compliance audit: legal due diligence of the site against the national inspection criteria, with a risk report and an actionable remediation plan.
 

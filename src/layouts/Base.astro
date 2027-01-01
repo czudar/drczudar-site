@@ -19,7 +19,9 @@ const navItems = [
   [`${homeHref}#about`, t.nav.about], [`${homeHref}#practice`, t.nav.practice],
   [`${homeHref}#team`, t.nav.team], [`${base}/blog`, t.nav.blog], [`${homeHref}#contact`, t.nav.contact],
 ];
-const fullTitle = title || brand.name[locale];
+// A kínai irodanév csak a bejegyzett névvel együtt állhat (brand-tokens: name_zh, name_zh_full).
+const firmName = locale === 'zh' ? `${brand.name.zh}（${brand.name.hu}）` : brand.name[locale];
+const fullTitle = title || firmName;
 const desc = description || brand.tagline[locale];
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 ---
@@ -36,7 +38,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   ))}
   <link rel="alternate" hreflang="x-default" href={new URL(alt.hu, Astro.site).href} />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content={brand.name[locale]} />
+  <meta property="og:site_name" content={firmName} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
   <meta property="og:url" content={canonical} />
@@ -52,7 +54,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   <a class="skip" href="#main">{t.skipToContent}</a>
   <header class="site-head">
     <div class="wrap head-in">
-      <a class="brand" href={homeHref} aria-label={brand.name[locale]}>
+      <a class="brand" href={homeHref} aria-label={firmName}>
         <img src="/dhh-mark.png" alt="DHH" />
         <span class="wm">CZUDAR&nbsp;DHH<small>{brand.networkFooter}</small></span>
       </a>
@@ -75,19 +77,19 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   <footer class="site-foot">
     <div class="wrap">
       <p class="foot-net"><a href={network.url[locale]} target="_blank" rel="noopener noreferrer" style="color:var(--gold-soft)">{brand.networkFooter} ↗</a></p>
-      <p>{brand.name[locale]} · {office.hqAddress} · {office.bar} {office.barRegNo} · {office.web}</p>
+      <p>{firmName} · {office.hqAddress} · {office.bar} {office.barRegNo} · {office.web}</p>
       <p class="foot-legal">
         {locale === 'hu' && (<Fragment>
-          Ezt a weboldalt a {brand.name[locale]}, a <a href={BP_BAR} target="_blank" rel="noopener">Budapesti Ügyvédi Kamara</a> által nyilvántartott ügyvédi iroda tartja fenn az ügyvédekre vonatkozó jogszabályok és belső szabályzatok szerint, melyek az ügyféljogokra vonatkozó tájékoztatással együtt a <a href={MU_BAR} target="_blank" rel="noopener">Magyar Ügyvédi Kamara</a> honlapján elérhetők. Az ügyvédi honlap tartalmára és megjelenésére vonatkozó rendelkezéseket a Magyar Ügyvédi Kamara által megalkotott, az ügyvédi hivatás etikai szabályairól és elvárásairól szóló szabályzat tartalmazza. A honlapon megtalálható információk kizárólag általános tájékoztatást szolgálnak, nem minősülnek ajánlatnak vagy jogi tanácsnak.
+          Ezt a weboldalt a {firmName}, a <a href={BP_BAR} target="_blank" rel="noopener">Budapesti Ügyvédi Kamara</a> által nyilvántartott ügyvédi iroda tartja fenn az ügyvédekre vonatkozó jogszabályok és belső szabályzatok szerint, melyek az ügyféljogokra vonatkozó tájékoztatással együtt a <a href={MU_BAR} target="_blank" rel="noopener">Magyar Ügyvédi Kamara</a> honlapján elérhetők. Az ügyvédi honlap tartalmára és megjelenésére vonatkozó rendelkezéseket a Magyar Ügyvédi Kamara által megalkotott, az ügyvédi hivatás etikai szabályairól és elvárásairól szóló szabályzat tartalmazza. A honlapon megtalálható információk kizárólag általános tájékoztatást szolgálnak, nem minősülnek ajánlatnak vagy jogi tanácsnak.
         </Fragment>)}
         {locale === 'en' && (<Fragment>
-          This website is maintained by {brand.name[locale]}, a law firm registered with the <a href={BP_BAR} target="_blank" rel="noopener">Budapest Bar Association</a>, in accordance with the laws and internal regulations applicable to attorneys, which — together with information on client rights — are available on the website of the <a href={MU_BAR} target="_blank" rel="noopener">Hungarian Bar Association</a>. The provisions applicable to the content and appearance of an attorney's website are set out in the regulation on the ethical rules and expectations of the legal profession adopted by the Hungarian Bar Association. The information on this website is provided for general information only and does not constitute an offer or legal advice.
+          This website is maintained by {firmName}, a law firm registered with the <a href={BP_BAR} target="_blank" rel="noopener">Budapest Bar Association</a>, in accordance with the laws and internal regulations applicable to attorneys, which — together with information on client rights — are available on the website of the <a href={MU_BAR} target="_blank" rel="noopener">Hungarian Bar Association</a>. The provisions applicable to the content and appearance of an attorney's website are set out in the regulation on the ethical rules and expectations of the legal profession adopted by the Hungarian Bar Association. The information on this website is provided for general information only and does not constitute an offer or legal advice.
         </Fragment>)}
         {locale === 'zh' && (<Fragment>
-          本网站由 {brand.name[locale]} 维护，该所是在<a href={BP_BAR} target="_blank" rel="noopener">布达佩斯律师公会</a>注册的律师事务所，并遵守适用于律师的法律法规及内部规章；上述规定连同有关客户权利的信息，可在<a href={MU_BAR} target="_blank" rel="noopener">匈牙利全国律师公会</a>网站查阅。有关律师网站内容与呈现的规定，载于匈牙利全国律师公会制定的关于律师职业道德规则与要求的规章。本网站信息仅供一般参考，不构成要约或法律意见。
+          本网站由 {firmName} 维护，该所是在<a href={BP_BAR} target="_blank" rel="noopener">布达佩斯律师公会</a>注册的律师事务所，并遵守适用于律师的法律法规及内部规章；上述规定连同有关客户权利的信息，可在<a href={MU_BAR} target="_blank" rel="noopener">匈牙利全国律师公会</a>网站查阅。有关律师网站内容与呈现的规定，载于匈牙利全国律师公会制定的关于律师职业道德规则与要求的规章。本网站信息仅供一般参考，不构成要约或法律意见。
         </Fragment>)}
         {locale === 'ko' && (<Fragment>
-          본 웹사이트는 <a href={BP_BAR} target="_blank" rel="noopener">부다페스트 변호사회</a>(Budapesti Ügyvédi Kamara)에 등록된 법률사무소인 {brand.name[locale]}가 변호사에게 적용되는 법령 및 내부 규정에 따라 운영합니다. 해당 법령과 규정은 의뢰인의 권리에 관한 안내와 함께 <a href={MU_BAR} target="_blank" rel="noopener">헝가리 변호사협회</a>(Magyar Ügyvédi Kamara) 웹사이트에서 확인하실 수 있습니다. 변호사 웹사이트의 내용 및 표현 방식에 관한 사항은 헝가리 변호사협회가 제정한 변호사 직업윤리 규칙 및 요구사항에 관한 규정에서 정하고 있습니다. 본 웹사이트에 게재된 정보는 일반적인 정보 제공만을 목적으로 하며, 청약이나 법률 자문에 해당하지 않습니다.
+          본 웹사이트는 <a href={BP_BAR} target="_blank" rel="noopener">부다페스트 변호사회</a>(Budapesti Ügyvédi Kamara)에 등록된 법률사무소인 {firmName}가 변호사에게 적용되는 법령 및 내부 규정에 따라 운영합니다. 해당 법령과 규정은 의뢰인의 권리에 관한 안내와 함께 <a href={MU_BAR} target="_blank" rel="noopener">헝가리 변호사협회</a>(Magyar Ügyvédi Kamara) 웹사이트에서 확인하실 수 있습니다. 변호사 웹사이트의 내용 및 표현 방식에 관한 사항은 헝가리 변호사협회가 제정한 변호사 직업윤리 규칙 및 요구사항에 관한 규정에서 정하고 있습니다. 본 웹사이트에 게재된 정보는 일반적인 정보 제공만을 목적으로 하며, 청약이나 법률 자문에 해당하지 않습니다.
         </Fragment>)}
       </p>
       <p style="margin-top:8px"><a href={privHref} style="color:var(--gold-soft)">{privLabel}</a> · <button type="button" id="cookie-settings" class="foot-cookie">{cookie.settings[locale]}</button></p>
