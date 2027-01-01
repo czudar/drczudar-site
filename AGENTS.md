@@ -101,8 +101,10 @@ Sem a repóba, sem PR-be, kommentbe vagy Issue-ba nem kerülhet:
 - Nem töröl ágat, PR-t, Issue-t.
 - Nem nyúl más projekt repójához, adatbázisához vagy dokumentumaihoz.
 
-## 10. Nyitott kérdések (MP-döntésre várnak)
+## 10. MP-döntések
 
-1. Maradjon-e az R0 automatikus merge? Az R0 meghatározása szerint a közzétett oldal nem változik, de a merge a deployt így is elindítja.
-2. Legyen-e a `main`-en ruleset (kötelező `build` check, kötelező PR)? Jelenleg nincs.
-3. Kiváltsa-e a Google Fonts külső betöltését helyben tárolt betűkészlet?
+| Dátum | Tárgy | Döntés |
+|---|---|---|
+| 2026-12-27 | R0 automatikus merge | Marad, a 3. pont feltételeivel. |
+| 2026-12-27 | Ruleset a `main`-en | Megerősítve. A `main-protection` ruleset 2026-10-07 óta él: kötelező PR, kötelező `build` check, tiltott force-push és ágtörlés. Módosítani csak az MP módosíthatja (ágens repóbeállítást nem módosít). |
+| 2026-12-27 | Google Fonts | Helyben tárolt betűkészlet váltja ki (#11). |
