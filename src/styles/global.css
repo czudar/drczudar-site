@@ -5,7 +5,8 @@ html{scroll-behavior:smooth}
 [id]{scroll-margin-top:88px} /* a sticky fejléc ne takarja el a horgonyra ugró szakaszcímeket */
 body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
 :lang(zh){font-family:var(--cjks),var(--sans)}
-/* Koreai: a --kr/--krs az általános család (serif, sans-serif) elé kerül, különben a hangul rendszerbetűvel jelenik meg. */
+/* Kínai és koreai: a Noto SC, illetve KR az általános család (serif, sans-serif) elé kerül, különben az írásjegyek rendszerbetűvel jelennek meg. */
+:lang(zh){--display:var(--display-latin),var(--cjk);--sans:var(--sans-latin),var(--cjks)}
 :lang(ko){--display:var(--display-latin),var(--kr);--sans:var(--sans-latin),var(--krs)}
 :lang(ko){font-family:var(--sans);word-break:keep-all;overflow-wrap:anywhere} /* 한국어: latin betűk a márkabetűvel, hangul Noto Sans KR; szó közben nem tör */
 img{max-width:100%;display:block}
