@@ -13,7 +13,7 @@ reviewNote: "Frissítve 2026. október 29-én: ez a cikk a 2026. szeptemberi vá
 
 *Hogyan előzhetik meg a kínai vállalatok a közigazgatási szankciók kockázatát Magyarországon – II. rész*
 
-dr. Czudar Balázs, DHH Budapest Office (Czudar DHH Ügyvédi Iroda); Cheng Tao 成焘, 山东德衡律师事务所 (DHH Qingdao) · 2026. október
+dr. Czudar Balázs, DHH Hungary (Czudar DHH Ügyvédi Iroda); Cheng Tao 成焘, 山东德衡律师事务所 (DHH Qingdao) · 2026. október
 
 ## ÖSSZEFOGLALÓ
 
@@ -236,7 +236,7 @@ A belső megfelelési csapat szükséges, de nem elegendő a magyar szabályozá
 - a 2026. október 25. óta hatályos bírságrendszerben a korábbi végleges döntések száma és jellege ugyanannyit számít, mint a bírság összege;
 - a támogatások és a kiemelt státusz felülvizsgálata valójában tárgyalás, amelyben a mozgástér az írásos bizonyítékok minőségén múlik.
 
-A DHH Budapest Office (Czudar DHH Ügyvédi Iroda) csapata régóta szolgálja a Magyarországon működő ázsiai gyártókat; vezető ügyvédei több mint tíz éve gyakorolják a hivatást. Az iroda a következő meghatározott jogi szolgáltatásokat nyújtja:
+A DHH Hungary (Czudar DHH Ügyvédi Iroda) csapata régóta szolgálja a Magyarországon működő ázsiai gyártókat; vezető ügyvédei több mint tíz éve gyakorolják a hivatást. Az iroda a következő meghatározott jogi szolgáltatásokat nyújtja:
 
 1. Jogalkalmazás-orientált megfelelési audit: a telephely jogi átvilágítása az országos ellenőrzési szempontok szerint, kockázati jelentéssel és végrehajtható helyreállítási tervvel.
 

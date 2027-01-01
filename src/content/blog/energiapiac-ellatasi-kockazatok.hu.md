@@ -6,6 +6,7 @@ date: 2022-06-30
 author: "dr. Czudar Balázs"
 excerpt: "Az ipari felhasználók évekre előre lekötik az áram- és gázbeszerzésüket – de mi történik, ha a kereskedő csődbe megy, és a leszerződött ár többszörösét kell fizetni? Egy 2021-es energiakereskedői csődvédelmi ügy tanulságai és a felhasználók jogi mozgástere."
 draft: false
+reviewNote: "A cikk a megjelenésekor (2022. június 30.) fennálló piaci és jogi helyzetet tükrözi; azóta nem frissítettük."
 ---
 
 - Áram és gáz nélkül maradhatnak az ipari felhasználók, ha a kereskedő csődbe megy?

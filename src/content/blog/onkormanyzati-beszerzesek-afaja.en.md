@@ -3,9 +3,10 @@ title: "VAT on Municipal Procurement – Legal Optimisation"
 lang: "en"
 key: "onkormanyzati-beszerzesek-afaja"
 date: 2023-02-10
-author: "dr. Czudar Balázs"
+author: "dr. Balázs Czudar"
 excerpt: "Municipalities often order public services from their own companies at VAT-inclusive prices — yet, under a public service contract and subject to certain conditions, they could finance essentially the same activity free of VAT. The legal boundary between a subsidy and consideration."
 draft: false
+reviewNote: "This article reflects the market and legal situation at the time of publication (10 February 2023); it has not been updated since."
 ---
 
 Municipalities often provide many public services — for example, local media services — through companies of their own that they have set up for this purpose. A typical practice is that, in such cases, the municipality orders the service from its own company as a business undertaking and pays a service fee increased by VAT for it.

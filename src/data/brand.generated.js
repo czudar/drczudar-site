@@ -1,22 +1,22 @@
 // AUTOMATIKUSAN GENERÁLT — NE SZERKESZD KÉZZEL.
-// Forrás: czudar-brand/brand-tokens.yaml · generálva: 2026-10-29T08:56:27.926Z
+// Forrás: czudar-brand/brand-tokens.yaml · generálva: 2027-01-01T10:59:18.642Z
 // Újragenerálás: npm run sync (a build ezt automatikusan lefuttatja).
 export default {
-  "_generatedAt": "2026-10-29T08:56:27.926Z",
+  "_generatedAt": "2027-01-01T10:59:18.642Z",
   "_source": "czudar-brand/brand-tokens.yaml",
   "brand": {
     "name": {
       "hu": "Czudar DHH Ügyvédi Iroda",
       "en": "Czudar DHH Law Firm",
-      "zh": "德和衡布达佩斯办公室",
+      "zh": "德和衡（匈牙利）律师事务所",
       "ko": "Czudar DHH 법률사무소"
     },
-    "networkLabel": "DHH Budapest Office",
+    "networkLabel": "DHH Hungary",
     "networkParent": {
       "latin": "Beijing DHH Law Firm",
       "zh": "北京德和衡"
     },
-    "networkFooter": "DHH Budapest Office · 北京德和衡",
+    "networkFooter": "DHH Hungary · 北京德和衡",
     "tagline": {
       "hu": "Jogi megoldások személyre szabva — hatékony és optimalizált jogvédelem.",
       "en": "Legal solutions, tailored — effective, optimised protection",

@@ -3,7 +3,7 @@ title: "Chinese Companies in Hungary Under the New Government: What Has Changed,
 lang: "en"
 key: "2026-07-kinai-befektetesek"
 date: 2026-07-13
-author: "dr. Czudar Balázs"
+author: "dr. Balázs Czudar"
 coauthor: "Cheng Tao (DHH Qingdao)"
 excerpt: "Hungary's 2026 change of government is a regulatory reset, not an anti-China turn: the new system is stricter but more predictable, and for prepared investors who take compliance seriously, it is a competitive advantage."
 draft: false
