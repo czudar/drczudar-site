@@ -3,7 +3,7 @@ title: "Hungary’s Investment Policy under the Magyar Government: Analysis and 
 lang: "en"
 key: "2026-09-hatosagi-szigor"
 date: 2026-10-29
-author: "dr. Czudar Balázs"
+author: "dr. Balázs Czudar"
 coauthor: "Cheng Tao (DHH Qingdao)"
 excerpt: "Five months after Hungary’s change of government, enforcement against battery and heavy-industry plants has become more visible, not more arbitrary. Since 25 October 2026, fines for operating without or outside an environmental permit can reach 5% of the previous year’s net turnover for larger companies, capped at HUF 5 billion, with a floor of 0.5% of turnover for repeat or serious offenders. A ten-point compliance checklist for Chinese investors."
 source: "the official WeChat channel of DHH (德和衡律师), 29 October 2026 (in Chinese)"

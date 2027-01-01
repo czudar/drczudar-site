@@ -3,9 +3,10 @@ title: "The Energy Market and Supply Risks – What Happens If an Energy Trader 
 lang: "en"
 key: "energiapiac-ellatasi-kockazatok"
 date: 2022-06-30
-author: "dr. Czudar Balázs"
+author: "dr. Balázs Czudar"
 excerpt: "Industrial users lock in their electricity and gas years in advance — but what happens if the trader goes bankrupt and they have to pay a multiple of the contracted price? The lessons of a 2021 energy-trader bankruptcy-protection case and the legal room for manoeuvre available to users."
 draft: false
+reviewNote: "This article reflects the market and legal situation at the time of publication (30 June 2022); it has not been updated since."
 ---
 
 - Can industrial users be left without electricity and gas if their trader goes bankrupt?

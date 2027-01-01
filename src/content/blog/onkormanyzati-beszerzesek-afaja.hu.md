@@ -6,6 +6,7 @@ date: 2023-02-10
 author: "dr. Czudar Balázs"
 excerpt: "Az önkormányzatok gyakran saját cégüktől, áfával növelt díjon rendelik meg közszolgáltatásaikat – pedig közszolgáltatási szerződéssel, bizonyos feltételek teljesülése esetén, áfamentesen is finanszírozhatnák lényegében ugyanazt a tevékenységet. A támogatás és az ellenérték elhatárolásának jogi kérdései."
 draft: false
+reviewNote: "A cikk a megjelenésekor (2023. február 10.) fennálló piaci és jogi helyzetet tükrözi; azóta nem frissítettük."
 ---
 
 Az önkormányzatok számos közszolgáltatást, például a helyi médiaszolgáltatásokat, gyakran saját, erre a célra alapított vállalkozásaikon keresztül nyújtják. Jellemző gyakorlat, hogy ilyen esetben a szolgáltatást az önkormányzat a saját cégétől, mint vállalkozástól rendeli meg, és a szolgáltatásért áfával növelt vállalkozási díjat fizet.
